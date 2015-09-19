@@ -15,8 +15,8 @@ Before reading this, I recommend you to get familiarized with hexadecimal number
 
 | Byte | Meaning                                                 |
 |------|---------------------------------------------------------|
-| 1    | Packet Index                                            |
-| 2    | Packet Index                                            |
+| 1    | Packet Count                                            |
+| 2    | Packet Count                                            |
 | 3    | Unknown (0x01 with tested conditions)                   |
 | 4    | Confirmation of control byte                            |
 | 5    | Unknown (0x31 with tested conditions)                   |
