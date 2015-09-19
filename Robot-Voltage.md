@@ -3,7 +3,7 @@ The DS can calculate the robot voltage because the roboRIO sends a packet with d
 This packet has the following features:
 
 - It is 8 bytes long
-- Sent at a rate of **50 Hz** to port **1150** in the computer that runs the DriverStation
+- Sent at a rate of **50 Hz** by the robot from port *1110*
 - It contains the battery voltage of the robot
 - It contains a confirmation byte (which represents the current control mode, such as TeleOp or Auto)
 
