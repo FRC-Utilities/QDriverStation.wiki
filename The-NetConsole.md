@@ -1,0 +1,1 @@
+The NetConsole allows us to receive diagnostic messages from the roboRIO, such as code errors and/or warnings.
