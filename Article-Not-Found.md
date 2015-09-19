@@ -1,5 +1,3 @@
-# Article not Found
-
 Sorry the article that you requested was renamed, deleted or may be somewhere in a parallel universe.
 
 ## Links
