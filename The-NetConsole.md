@@ -4,4 +4,4 @@ The NetConsole allows us to receive diagnostic messages from the roboRIO, it can
 
 - The roboRIO uses the UDP protocol to send NetConsole messages
 - Messages are sent to 10.TE.AM.255 on port 6666
-- To receive such messages, you must "listen" for any incoming data in the IP and ports mentioned above.
+- To receive such messages, you must "listen" for any incoming data in the IP and network port mentioned above.
