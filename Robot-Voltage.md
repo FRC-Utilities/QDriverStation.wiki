@@ -33,5 +33,5 @@ Say that you receive a packet with the following data:
 We can observe that:
 
 - This is the sixth packet sent by the robot (0x00 and 0x06)
-- The robot is disabled (look at the 0x00 in the fourth place, [check this page]() to see more about control bytes
+- The robot is disabled (look at the 0x00 in the fourth place, [check this page]() to see more about control bytes)
 - The battery voltage is 11.219 Volts (0x0b and 0xdb)
