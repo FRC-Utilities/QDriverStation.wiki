@@ -30,6 +30,12 @@ Say that you receive a packet with the following data:
 
 > 0x00, 0x06, 0x01, 0x00, 0x31, 0x0b, 0xdb, 0x00
 
+Or in a nicer format:
+
+| **Byte** | 1        | 2        | 3        | 4        | 5        | 6        | 7        | 8        |
+|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| **Data** | 0x00     | 0x06     | 0x01     | 0x00     | 0x31     | 0x0b     | 0xdb     | 0x00     |
+
 We can observe that:
 
 - This is the sixth packet sent by the robot (0x00 and 0x06)
