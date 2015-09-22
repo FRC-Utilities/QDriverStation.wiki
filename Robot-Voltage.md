@@ -19,7 +19,7 @@ Before reading this, I recommend you to get familiarized with hexadecimal number
 |------|---------------------------------------------------------|
 | 1    | Packet Count                                            |
 | 2    | Packet Count                                            |
-| 3    | Unknown (0x01 with tested conditions)                   |
+| 3    | Section Header: Rio Status                              |
 | 4    | Confirmation of control byte                            |
 | 5    | Unknown (0x31 with tested conditions)                   |
 | 6    | Whole numbers in battery voltage (e.g. **12** in 12.04) |
